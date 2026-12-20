@@ -17,6 +17,7 @@ Both notebooks run on a simulator. The last part of each is optional: it runs on
 
 ## Going further
 
-The four-week live course *Quantum Algorithms for Molecules and Materials* takes each step of this lesson in full: [maven.com/faryad/qalgos](https://maven.com/faryad/qalgos)
+- **Quantum Algorithms for Molecules and Materials:** the four-week live course that takes each step of this lesson in full. [maven.com/faryad/qalgos](https://maven.com/faryad/qalgos)
+- **Applied Quantum Machine Learning:** the live course on building and evaluating quantum machine learning models in Qiskit. [maven.com/faryad/aqml](https://maven.com/faryad/aqml)
 
 Dr. Muhammad Faryad · [linkedin.com/in/mfaryad](https://www.linkedin.com/in/mfaryad/)
