@@ -2,7 +2,7 @@
 
 Slides and notebooks for the lightning lesson by Dr. Muhammad Faryad: one circuit, quantum phase estimation, and two applications of it.
 
-**Live session and recording:** the lesson runs live on Zoom, free, through Maven. [Sign up here](https://maven.com/p/e1fbc7/how-quantum-algorithms-break-rsa-and-simulate-molecules) to attend and to get the recording afterwards.
+**Recording:** get the full recording of the lesson, free, at [maven.com/p/e1fbc7](https://maven.com/p/e1fbc7/how-quantum-algorithms-break-rsa-and-simulate-molecules).
 
 | File | What it is | Open |
 |---|---|---|
