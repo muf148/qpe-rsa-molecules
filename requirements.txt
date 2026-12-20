@@ -1,0 +1,10 @@
+# Lightning lesson: How Quantum Algorithms Break RSA and Simulate Molecules
+# For VS Code / local Jupyter:  pip install -r requirements.txt
+# (Google Colab needs nothing: the first cell of each notebook installs these.)
+qiskit>=2.6
+qiskit-aer>=0.18
+qiskit-ibm-runtime>=0.52
+pylatexenc
+matplotlib
+numpy
+ipykernel
